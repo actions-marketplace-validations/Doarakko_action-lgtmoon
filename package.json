@@ -24,7 +24,7 @@
     "@octokit/core": "^7.0.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.4",
+    "@biomejs/biome": "2.6.12",
     "@vercel/ncc": "^0.38.0"
   }
 }
